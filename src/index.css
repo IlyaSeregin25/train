@@ -1,0 +1,13 @@
+:root {
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+}
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin-inline: auto;
+}
